@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this artifact, please cite the associated manuscript."
+title: "Dual-Granularity Privacy-Preserving AMI Access for Aggregate Verification and Bounded Record Inspection"
+type: software
+version: 1.0.0
+date-released: 2026-07-23
+authors:
+  - family-names: Han
+    given-names: Longbo
+  - family-names: Lu
+    given-names: Yi
+  - family-names: Hu
+    given-names: Gengran
+  - family-names: Guo
+    given-names: Min
+  - family-names: You
+    given-names: Lin
+    email: mryoulin@gmail.com
+abstract: >-
+  Prototype and reproducibility artifact for dual-granularity aggregate and
+  bounded-record access over one Paillier AMI ciphertext collection.

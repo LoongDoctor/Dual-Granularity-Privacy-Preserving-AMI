@@ -1,0 +1,38 @@
+{
+  "all_correct": true,
+  "correctness_batches": 36,
+  "all_attacks_rejected": true,
+  "attack_count": 8,
+  "active_observed_clients": 361,
+  "intervals": 2976,
+  "max_population": 10000,
+  "fixed_point_scale": 1000,
+  "max_quantization_error_units": 5.0,
+  "max_lifecycle_p95_ms": 0.5435524999999999,
+  "max_lifecycle_operation": "canonical_set_update",
+  "max_lifecycle_population": 10000,
+  "fits": [
+    {
+      "paillier_bits": 2048,
+      "intercept_ms": 9.479460819757302,
+      "slope_ms_per_meter": 0.05542514889378112,
+      "r_squared": 0.9999913728823309,
+      "p50_10000_ms": 563.1276385,
+      "p95_10000_ms": 572.08957555,
+      "p99_10000_ms": 572.8852032799999,
+      "p99_p50_10000": 1.0173274478340135,
+      "queries_per_second_10000": 1.7757963410634479
+    },
+    {
+      "paillier_bits": 3072,
+      "intercept_ms": 29.946462092720814,
+      "slope_ms_per_meter": 0.11285013420082125,
+      "r_squared": 0.9999919843777656,
+      "p50_10000_ms": 1158.54269,
+      "p95_10000_ms": 1241.20219825,
+      "p99_10000_ms": 1252.89342554,
+      "p99_p50_10000": 1.0814391531312497,
+      "queries_per_second_10000": 0.8631533465547135
+    }
+  ]
+}

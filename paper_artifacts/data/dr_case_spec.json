@@ -1,0 +1,10 @@
+{
+  "dataset": "UCI ElectricityLoadDiagrams20112014",
+  "dataset_sha256": "f6c4d0e0df12ecdb9ea008dd6eef3518adb52c559d04a9bac2e1b81dcfc8d4e1",
+  "portfolio": "first 100 active clients after selecting January 2014",
+  "event_date": "2014-01-22",
+  "event_window": "[17:00, 19:00) at 15-minute resolution",
+  "baseline": "slot-wise mean over the preceding five weekdays",
+  "interval_hours": 0.25,
+  "interpretation": "observational baseline-to-event difference; not a causal demand-response estimate"
+}

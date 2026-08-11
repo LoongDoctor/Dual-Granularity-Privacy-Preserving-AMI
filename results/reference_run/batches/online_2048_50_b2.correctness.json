@@ -1,0 +1,10 @@
+{
+  "population": 50,
+  "paillier_bits": 2048,
+  "batch_index": 2,
+  "repetitions": 10,
+  "encoded_plaintext_sum": 3985397,
+  "recovered_encoded_sum": 3985397,
+  "matches_plaintext": true,
+  "workload_mode": "trace-derived-cyclic-valid-ciphertexts"
+}

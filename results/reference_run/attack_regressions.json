@@ -1,0 +1,50 @@
+[
+  {
+    "attack_id": "cross-meter",
+    "rejected": true,
+    "exception_type": "ValueError",
+    "message": "Internal validation failed"
+  },
+  {
+    "attack_id": "cross-feeder",
+    "rejected": true,
+    "exception_type": "ValueError",
+    "message": "Internal validation failed"
+  },
+  {
+    "attack_id": "cross-window",
+    "rejected": true,
+    "exception_type": "ValueError",
+    "message": "Internal validation failed"
+  },
+  {
+    "attack_id": "cross-purpose",
+    "rejected": true,
+    "exception_type": "ValueError",
+    "message": "Internal validation failed"
+  },
+  {
+    "attack_id": "item-to-aggregate",
+    "rejected": true,
+    "exception_type": "PermissionError",
+    "message": "delegation condition does not match token"
+  },
+  {
+    "attack_id": "aggregate-to-item",
+    "rejected": true,
+    "exception_type": "PermissionError",
+    "message": "delegation condition does not match token"
+  },
+  {
+    "attack_id": "aggregate-set-substitution",
+    "rejected": true,
+    "exception_type": "ValueError",
+    "message": "aggregate ciphertext does not match its member set"
+  },
+  {
+    "attack_id": "stale-epoch-replay",
+    "rejected": true,
+    "exception_type": "PermissionError",
+    "message": "delegation epoch is not active"
+  }
+]

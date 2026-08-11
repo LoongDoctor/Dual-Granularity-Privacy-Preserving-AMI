@@ -1,0 +1,9 @@
+attack,rejected,exception_type,message
+cross-meter,True,ValueError,Internal validation failed
+cross-feeder,True,ValueError,Internal validation failed
+cross-window,True,ValueError,Internal validation failed
+cross-purpose,True,ValueError,Internal validation failed
+item-to-aggregate,True,PermissionError,delegation condition does not match token
+aggregate-to-item,True,PermissionError,delegation condition does not match token
+aggregate-set-substitution,True,ValueError,aggregate ciphertext does not match its member set
+stale-epoch-replay,True,PermissionError,delegation epoch is not active

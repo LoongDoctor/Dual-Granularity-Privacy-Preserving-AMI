@@ -1,0 +1,11 @@
+paillier_bits,window,batch_index,repetition,operation,latency_ms,workload_mode
+3072,1h,1,10,protect_reading_paillier,29.322823,observed-real-trace-value
+3072,1h,1,11,protect_reading_paillier,28.761403,observed-real-trace-value
+3072,1h,1,12,protect_reading_paillier,29.017301,observed-real-trace-value
+3072,1h,1,13,protect_reading_paillier,29.168659,observed-real-trace-value
+3072,1h,1,14,protect_reading_paillier,29.938712,observed-real-trace-value
+3072,1h,1,15,protect_reading_paillier,29.697859,observed-real-trace-value
+3072,1h,1,16,protect_reading_paillier,29.682225,observed-real-trace-value
+3072,1h,1,17,protect_reading_paillier,29.202009,observed-real-trace-value
+3072,1h,1,18,protect_reading_paillier,28.597476,observed-real-trace-value
+3072,1h,1,19,protect_reading_paillier,28.564857,observed-real-trace-value

@@ -1,0 +1,11 @@
+\begin{tabular}{lrrrrrr}
+\toprule
+Architecture & Paths & Storage & Release & Openings & States & Bounded item mode \\
+ & & (MB) & (MB) & exposed & & \\
+\midrule
+Fixed aggregate & 1 & 5.12 & 0.0013 & 0 & 1 & No \\
+Per-meter then sum & 1 & 18.42 & 13.3000 & 10,000 & 10,000 & Yes \\
+Dual path & 2 & 23.54 & 0.0013 & 0 & 2 & Yes \\
+Proposed & 1 & 18.42 & 0.0013 & 0 & 1 & Yes \\
+\bottomrule
+\end{tabular}

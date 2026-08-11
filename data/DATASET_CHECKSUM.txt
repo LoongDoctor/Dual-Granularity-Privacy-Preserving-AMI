@@ -1,0 +1,6 @@
+Dataset: ElectricityLoadDiagrams20112014
+DOI: 10.24432/C58C86
+License: CC BY 4.0
+Expected archive filename: electricityloaddiagrams20112014.zip
+SHA-256: f6c4d0e0df12ecdb9ea008dd6eef3518adb52c559d04a9bac2e1b81dcfc8d4e1
+The source archive is not redistributed in this package.

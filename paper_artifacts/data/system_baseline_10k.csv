@@ -1,0 +1,5 @@
+architecture,paths,storage_mb,release_bytes,component_openings_exposed,state_domains,bounded_record_support
+Fixed aggregate,1,5.12,1330,0,1,No
+Per-meter then sum,1,18.42,13300000,10000,10000,Yes
+Dual path,2,23.54,1330,0,2,Yes
+Proposed,1,18.42,1330,0,1,Yes

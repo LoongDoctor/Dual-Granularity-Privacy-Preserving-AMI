@@ -1,0 +1,11 @@
+.venv/
+.cache/
+.DS_Store
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+outputs/
+data/electricityloaddiagrams20112014.zip

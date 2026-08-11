@@ -1,0 +1,9 @@
+paillier_bits,threshold,population,mode,release_objects,release_bytes,disclosed_item_openings,aggregate_values_disclosed,derivation
+2048,1/1,10000,item-level-all-records,10000,13300000,10000,0,exact-from-serialized-artifact-sizes
+2048,1/1,10000,aggregate-only,1,1330,0,1,exact-from-serialized-artifact-sizes
+2048,3/5,10000,item-level-all-records,10000,20480000,10000,0,exact-from-serialized-artifact-sizes
+2048,3/5,10000,aggregate-only,1,2048,0,1,exact-from-serialized-artifact-sizes
+3072,1/1,10000,item-level-all-records,10000,17140000,10000,0,exact-from-serialized-artifact-sizes
+3072,1/1,10000,aggregate-only,1,1714,0,1,exact-from-serialized-artifact-sizes
+3072,3/5,10000,item-level-all-records,10000,24320000,10000,0,exact-from-serialized-artifact-sizes
+3072,3/5,10000,aggregate-only,1,2432,0,1,exact-from-serialized-artifact-sizes
